@@ -1,0 +1,5 @@
+analyse,modele,apprentissage,test,AUC,Brier
+ordre,Logit,54997,13745,0.78634274,0.19025353
+ordre,Probit,54997,13745,0.79466786,0.18644316
+sensibilite,Logit,52244,13096,0.79455278,0.18515924
+sensibilite,Probit,52244,13096,0.79441626,0.18592287
